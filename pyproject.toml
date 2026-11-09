@@ -1,0 +1,20 @@
+[project]
+name = "frazonae"
+version = "0.1.0"
+readme = "README.md"
+authors = [
+    { name = "Cobeguel"}
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.12.18,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "isort>=9.0.2",
+    "pytest>=9.2.0",
+    "ruff>=0.17.4",
+]
